@@ -14,14 +14,34 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Bloby22&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&ring_color=00ff41&include_all_commits=true&count_private=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bloby22&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=8" height="170"/>
+<img src="https://raw.githubusercontent.com/Bloby22/Bloby22/stats-output/stats.svg" height="170"/>
+<img src="https://raw.githubusercontent.com/Bloby22/Bloby22/languages-output/languages.svg" height="170"/>
 
 </div>
 
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Bloby22&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=8b949e&dates=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## `> git log --graph`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Bloby22/Bloby22/activity-graph-output/activity-graph.svg" width="100%"/>
+
+</div>
+
+---
+
+## `> ./arcade`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Bloby22/Bloby22/pacman-output/galaga-contribution-graph.svg" width="100%"/>
 
 </div>
 
